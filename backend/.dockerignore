@@ -1,12 +1,18 @@
+
 # Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
+
+# Virtual environments
 env/
 venv/
 ENV/
+.venv/
+
+# Build and distribution
 build/
 develop-eggs/
 dist/
@@ -37,14 +43,17 @@ htmlcov/
 *.swo
 *~
 
-# OS
+# Operating system
 .DS_Store
 Thumbs.db
 
 # Logs
 *.log
 
-# Environment
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
 .env.local
 .env.*.local
 
@@ -52,6 +61,12 @@ Thumbs.db
 .git/
 .gitignore
 
+# Vector database generated files
+data/vector_store/
+
+# Temporary files
+*.tmp
+*.bak
+
 # Documentation
 README.md
-*.md
